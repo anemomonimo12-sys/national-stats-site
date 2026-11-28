@@ -1,11 +1,17 @@
-# AngkaNusa — Statistik Indonesia
+# national-stats-site
 
-Situs penjelasan independen atas angka-angka resmi Indonesia: tujuh
-indikator utama Badan Pusat Statistik (BPS) — penduduk, pertumbuhan
-ekonomi, inflasi, pengangguran, kemiskinan, IPM, dan ekspor — dengan tren
-2020–2024, sumber, dan konteksnya.
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/anemomonimo12-sys/national-stats-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/anemomonimo12-sys/national-stats-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
-Situs statis tanpa build step: `app/` disajikan apa adanya, tanpa satu pun
-permintaan jaringan. Jalankan lokal dengan `node serve.ts`, lalu buka
-http://localhost:8080. Masukkan dengan `mkdir -p out &&
-MAKEFUN_OUTPUT_DIR=out node main.ts`.
+AngkaNusa — an original Indonesian national statistics site (BPS data): 7 indicators with 2020-2024 trends, detail pages, province rankings, and canvas charts; static, no build step, no network references.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
