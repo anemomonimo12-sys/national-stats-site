@@ -39,6 +39,7 @@ export function drawLine(canvas, years, values, decimals) {
   ctx.fillStyle = '#6b6558';
   ctx.font = '12px system-ui, sans-serif';
   ctx.lineWidth = 1;
+  // Axis labels use one decimal: the full precision belongs on the points.
   for (let g = 0; g <= 3; g += 1) {
     const v = lo + ((hi - lo) * g) / 3;
     const gy = y(v);
@@ -47,7 +48,7 @@ export function drawLine(canvas, years, values, decimals) {
     ctx.lineTo(width - pad.right, gy);
     ctx.stroke();
     ctx.textAlign = 'right';
-    ctx.fillText(fmt(v, decimals), pad.left - 8, gy + 4);
+    ctx.fillText(fmt(v, 1), pad.left - 8, gy + 4);
   }
   ctx.textAlign = 'center';
   years.forEach((yr, i) => {
